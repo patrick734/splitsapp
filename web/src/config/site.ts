@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    splits: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    splits: "0xE58a15E2908A2F1FF6531De61D93d6C53AC4bd04" as `0x${string}` | "",
+    feeVault: "0x34912a3D3843504a2f5D8ed43c61Fe27B14C9809" as `0x${string}` | "",
     /** The $SPLIT token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Splits was deployed at. */
-  deployBlock: 0,
+  deployBlock: 19967025,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

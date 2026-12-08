@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 19967025,
+  "owner": "0xeB7C6108212AC3BE6368b68Dd6053B89263f3148",
+  "treasury": "0xeB7C6108212AC3BE6368b68Dd6053B89263f3148",
+  "SplitsFeeVault": "0x34912a3D3843504a2f5D8ed43c61Fe27B14C9809",
+  "Splits": "0xE58a15E2908A2F1FF6531De61D93d6C53AC4bd04",
+  "feeBps": 50,
+  "token": ""
+}
