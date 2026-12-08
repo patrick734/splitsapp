@@ -15,7 +15,7 @@ export const SITE = {
     splits: "0xE58a15E2908A2F1FF6531De61D93d6C53AC4bd04" as `0x${string}` | "",
     feeVault: "0x34912a3D3843504a2f5D8ed43c61Fe27B14C9809" as `0x${string}` | "",
     /** The $SPLIT token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x12B11f6681f25C152717F23EF9a8Afbd1ADe371E" as `0x${string}` | "",
   },
   /** Block Splits was deployed at. */
   deployBlock: 19967025,
